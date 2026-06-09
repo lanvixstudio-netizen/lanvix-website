@@ -1,0 +1,28 @@
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#050505,#12092b,#050505);
+color:#fff;min-height:100vh}
+header{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 8%;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+border-bottom:1px solid rgba(255,255,255,.1);
+position:sticky;top:0}
+nav a{color:#fff;text-decoration:none;margin:0 12px}
+.hero{padding:120px 8%;text-align:center}
+.glass{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.12);
+border-radius:24px;
+box-shadow:0 8px 32px rgba(0,0,0,.35);
+padding:30px}
+.btn{
+display:inline-block;padding:14px 28px;border-radius:30px;
+background:linear-gradient(45deg,#6f4cff,#a855f7);
+color:#fff;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+footer{text-align:center;padding:30px}
